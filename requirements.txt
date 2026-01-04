@@ -7,7 +7,7 @@ spacy
 nltk
 scikit-learn
 numpy
-tensorflow==2.13.0
+tensorflow>=2.13.0
 streamlit==1.27.0
 pdfplumber==0.10.1
 pytesseract==0.3.10
